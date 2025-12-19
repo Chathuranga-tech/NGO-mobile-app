@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "843215852720",
+    "firebase_url": "https://ar-ngo-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "ar-ngo",
+    "storage_bucket": "ar-ngo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:843215852720:android:ed582b4f8e44b05dd49775",
+        "android_client_info": {
+          "package_name": "com.example.ngo_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOo9EuequTnYVLHJDSNSV_YwaEETPYDP0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
